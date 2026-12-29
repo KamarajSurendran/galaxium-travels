@@ -40,7 +40,7 @@ export const Header = () => {
           <Link to="/" className="flex items-center gap-3">
             <span className="h-2 w-2 rounded-full bg-star-white shadow-[0_0_12px_rgba(249,250,251,0.9)]" aria-hidden />
             <span className="text-lg font-semibold tracking-tight text-star-white">
-              Galaxium <span className="font-normal text-star-white/55">Travels</span>
+              Galaxium <span className="font-normal text-star-white/55">Travel Agency</span>
             </span>
           </Link>
 
